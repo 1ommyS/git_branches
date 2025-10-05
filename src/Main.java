@@ -34,5 +34,6 @@ public class Main {
     public static void main(String[] args) {
         System.out.println(buildSignature("createUser", new String[]{"name", "age", "isActive"}));
 
+        System.out.println("б дерево говно");
     }
 }
