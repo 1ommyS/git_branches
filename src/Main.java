@@ -36,5 +36,6 @@ public class Main {
                 ("createUser", new String[]{"name", "age", "isActive"})
         );
 
+        System.out.println("б дерево говно");
     }
 }
